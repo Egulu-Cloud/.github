@@ -1,50 +1,42 @@
-<p align="center">
-  <a href="https://egulu.cloud/"><img src="https://raw.githubusercontent.com/Egulu-Cloud/.github/main/profile/egulu.png" width="72" alt="Egulu"></a>
-</p>
+# Egulu Cloud
 
-<h1 align="center">Egulu Cloud</h1>
+Deploy a web app, run containers and connect a database in one project. Use the console to explore, the CLI to work from a terminal, or an SDK to build the same operations into your own tools.
 
-<p align="center">Deploy a web app, run containers and connect a database from one project.</p>
+[**Open the console ↗**](https://console.egulu.cloud/) &nbsp; · &nbsp; [Documentation](https://docs.egulu.cloud/) &nbsp; · &nbsp; [Products](https://egulu.cloud/products) &nbsp; · &nbsp; [Pricing](https://egulu.cloud/pricing) &nbsp; · &nbsp; [Contact](https://egulu.cloud/contact)
 
-<p align="center">
-  <a href="https://egulu.cloud/">Website</a> &nbsp;·&nbsp;
-  <a href="https://console.egulu.cloud/">Console</a> &nbsp;·&nbsp;
-  <a href="https://docs.egulu.cloud/">Documentation</a> &nbsp;·&nbsp;
-  <a href="https://egulu.cloud/pricing">Pricing</a> &nbsp;·&nbsp;
-  <a href="https://egulu.cloud/contact">Contact</a>
-</p>
+[![The CLI command egulu locations list calls GET /v1/locations](https://raw.githubusercontent.com/Egulu-Cloud/.github/main/profile/locations.png)](https://docs.egulu.cloud/cli/locations/list.html)
 
-## Start building
+## Choose a starting point
 
-[Explore the products](https://egulu.cloud/products) to see what you can run on Egulu Cloud. For your first deployment, start with [Web Apps](https://egulu.cloud/products/web-apps). To automate a project, choose a client below. Each guide includes installation steps and a first command or example.
+| Tool | First task | Requirements |
+| :--- | :--- | :--- |
+| <img src="https://raw.githubusercontent.com/Egulu-Cloud/.github/main/profile/cli.svg" width="20" height="20" alt=""> &nbsp; [**Egulu CLI**](https://github.com/Egulu-Cloud/cli#install) | Sign in with a passkey and list locations | Linux, macOS or Windows |
+| <img src="https://raw.githubusercontent.com/Egulu-Cloud/.github/main/profile/dotnet.svg" width="20" height="20" alt=""> &nbsp; [**.NET**](https://github.com/Egulu-Cloud/sdk-dotnet#install) | Count the available locations in C# | .NET 10 |
+| <img src="https://raw.githubusercontent.com/Egulu-Cloud/.github/main/profile/python.svg" width="20" height="20" alt=""> &nbsp; [**Python**](https://github.com/Egulu-Cloud/sdk-python#install) | Print location IDs and handle API errors | Python 3.10+ |
+| <img src="https://raw.githubusercontent.com/Egulu-Cloud/.github/main/profile/typescript.svg" width="20" height="20" alt=""> &nbsp; [**TypeScript**](https://github.com/Egulu-Cloud/sdk-typescript#install) | Read a list of instances one page at a time | Node.js 20+ |
+| <img src="https://raw.githubusercontent.com/Egulu-Cloud/.github/main/profile/go.svg" width="20" height="20" alt=""> &nbsp; [**Go**](https://github.com/Egulu-Cloud/sdk-go#install) | Give an API request a 15-second deadline | Go 1.27+ |
+| <img src="https://raw.githubusercontent.com/Egulu-Cloud/.github/main/profile/opentofu.svg" width="20" height="20" alt=""> &nbsp; [**Infrastructure as code**](https://github.com/Egulu-Cloud/terraform-provider-plat#install) | Validate a configuration with a local provider | OpenTofu or Terraform |
 
-| Tool | Use it to | Get started |
-| --- | --- | --- |
-| [Egulu CLI](https://github.com/Egulu-Cloud/cli) | Inspect resources from a terminal or a CI job | [Linux, macOS and Windows](https://github.com/Egulu-Cloud/cli#install) |
-| [.NET](https://github.com/Egulu-Cloud/sdk-dotnet) | Call the API with typed C# request builders | [.NET 10 package](https://github.com/Egulu-Cloud/sdk-dotnet#install) |
-| [TypeScript](https://github.com/Egulu-Cloud/sdk-typescript) | Add cloud operations to a Node.js service | [ES modules and types](https://github.com/Egulu-Cloud/sdk-typescript#install) |
-| [Python](https://github.com/Egulu-Cloud/sdk-python) | Build inventory scripts with Python 3.10+ | [Python wheel](https://github.com/Egulu-Cloud/sdk-python#install) |
-| [Go](https://github.com/Egulu-Cloud/sdk-go) | Integrate the API into Go services and tools | [Go module](https://github.com/Egulu-Cloud/sdk-go#install) |
-| [OpenTofu and Terraform](https://github.com/Egulu-Cloud/terraform-provider-plat) | Describe infrastructure in version-controlled configuration | [Provider packages](https://github.com/Egulu-Cloud/terraform-provider-plat#install) |
+Prefer the browser? [Start with Web Apps](https://egulu.cloud/products/web-apps) to explore hosting options for your project.
 
-## Try a read-only request
+## Make your first request
 
-After [installing the CLI](https://github.com/Egulu-Cloud/cli#install), sign in with your passkey and list the locations available to you.
+[Install the CLI](https://github.com/Egulu-Cloud/cli#install) and run these commands. The first opens a browser for passkey sign-in. The second lists locations without creating resources.
 
 ```sh
 egulu auth signin --api https://api.egulu.cloud --portal https://console.egulu.cloud
 egulu locations list --api https://api.egulu.cloud
 ```
 
-The SDK guides use the same [locations request](https://docs.egulu.cloud/cli/locations/list.html). You can compare the responses across languages without provisioning infrastructure.
+Each SDK guide calls the [same endpoint](https://docs.egulu.cloud/cli/locations/list.html), so you can switch languages and compare results.
 
-[Developer guides](https://egulu.cloud/developers) · [CLI reference](https://docs.egulu.cloud/cli/index.html) · [HTTP API](https://docs.egulu.cloud/api/)
+[Developer guides](https://egulu.cloud/developers) · [CLI reference](https://docs.egulu.cloud/cli/index.html) · [HTTP API](https://docs.egulu.cloud/api/) · [GitLab projects](https://gitlab.com/egulu-cloud)
 
 ## Get help
 
-- **Client bugs and feature requests** belong in the relevant repository’s Issues tab. Share your version and a minimal example with sample data.
-- **Account, project and billing questions** go to [support@egulu.cloud](mailto:support@egulu.cloud).
-- **Security concerns** should go privately to [security@egulu.cloud](mailto:security@egulu.cloud). See [how to report a vulnerability](https://egulu.cloud/security#report).
-- **Reports of abuse** go to [abuse@egulu.cloud](mailto:abuse@egulu.cloud).
+- **Code and examples** · Open an issue in the relevant GitHub project with your version and a minimal example using sample data.
+- **Account or billing** · Contact [support@egulu.cloud](mailto:support@egulu.cloud).
+- **Security** · [Report a vulnerability privately](https://egulu.cloud/security#report) to [security@egulu.cloud](mailto:security@egulu.cloud).
+- **Abuse** · Email [abuse@egulu.cloud](mailto:abuse@egulu.cloud).
 
 Keep credentials, personal information and project data out of public issues.
